@@ -1,0 +1,1 @@
+A continuación se muestra el diagrama de casos de uso que se evaluaron en el release v1.0
